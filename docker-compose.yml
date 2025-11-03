@@ -1,0 +1,13 @@
+services:
+    redis:
+        image: redis:7.4.2
+        container_name: redis-cache
+        command: [ "redis-server", "--appendonly", "yes" ]
+        ports:
+            - "6379:6379"
+        volumes:
+            - cache-database:/data
+
+
+volumes:
+    cache_database:
