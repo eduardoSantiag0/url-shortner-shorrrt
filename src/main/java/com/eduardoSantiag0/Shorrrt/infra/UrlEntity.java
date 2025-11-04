@@ -1,4 +1,4 @@
-package com.eduardoSantiag0.Shorrrt;
+package com.eduardoSantiag0.Shorrrt.infra;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -7,20 +7,20 @@ import jakarta.persistence.Table;
 import java.time.Instant;
 
 @Entity
-@Table(name = "short-urls")
+@Table(name = "urls")
 public class UrlEntity {
 
     @Id
-    @Column(name = "short-url")
+    @Column(name = "short_url")
     private String shortUrl;
 
-    @Column(name = "long-url", nullable = false, unique = true)
+    @Column(name = "long_url", nullable = false, unique = true)
     private String longUrl;
 
-    @Column(name = "created-at", nullable = false)
+    @Column(name = "created_at", nullable = false)
     private Instant createdAt;
 
-    @Column(name = "click-count", nullable = false)
+    @Column(name = "click_count", nullable = false)
     private Long clickCount;
 
 

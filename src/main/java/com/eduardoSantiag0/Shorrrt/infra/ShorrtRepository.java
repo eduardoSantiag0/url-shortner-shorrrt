@@ -1,4 +1,4 @@
-package com.eduardoSantiag0.Shorrrt;
+package com.eduardoSantiag0.Shorrrt.infra;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.List;

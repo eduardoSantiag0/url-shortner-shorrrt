@@ -1,4 +1,4 @@
-package com.eduardoSantiag0.Shorrrt;
+package com.eduardoSantiag0.Shorrrt.services;
 
 import org.springframework.stereotype.Component;
 import java.math.BigInteger;

@@ -1,6 +1,6 @@
-package com.eduardoSantiag0.Shorrrt;
+package com.eduardoSantiag0.Shorrrt.application;
 
-import org.springframework.cache.annotation.Cacheable;
+import com.eduardoSantiag0.Shorrrt.services.ShorrtService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -16,7 +16,6 @@ import java.util.Map;
 @RequestMapping("/api/v1/shorrrt")
 public class ShorrrtController {
 
-
     private final ShorrtService service;
 
     public ShorrrtController(ShorrtService service) {
@@ -31,8 +30,8 @@ public class ShorrrtController {
     }
 
     @GetMapping("/{shortUrl}")
-    @Cacheable(value = "urlsCache", key = "#shortUrl", condition = "#click")
     public ResponseEntity<Void> getOriginalUrl(@PathVariable String shortUrl) {
+
         String originalUrl = service.getOriginalUrl(shortUrl);
 
         if (originalUrl == null) {
